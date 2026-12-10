@@ -1,6 +1,6 @@
 # TES QR Entry Passes
 
-Automated digital entry pass generator and ticket validator built in Python (`Pillow` + `qrcode`) for the **Technical & Entrepreneurship Society (TES)**.
+Automated digital entry pass generator and ticket validator built in Python (`Pillow` + `qrcode`) for **The Enigma Society (TES)**.
 
 > **Live Ticket Validator:** [**https://kum4rexh.github.io/tes-qr-entry-passes/validator.html**](https://kum4rexh.github.io/tes-qr-entry-passes/validator.html)
 > **Interactive System Walkthrough:** [**https://kum4rexh.github.io/tes-qr-entry-passes/walkthrough.html**](https://kum4rexh.github.io/tes-qr-entry-passes/walkthrough.html)
