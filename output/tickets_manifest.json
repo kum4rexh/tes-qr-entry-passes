@@ -1,0 +1,202 @@
+{
+  "TES26-73F6-338B": {
+    "ticket_id": "TES26-73F6-338B",
+    "name": "Aarav Sharma",
+    "email": "aarav.sharma@example.test",
+    "year": "1",
+    "branch": "CSE",
+    "event": "TES Winter Tech Bootcamp 2026"
+  },
+  "TES26-44DB-EBD8": {
+    "ticket_id": "TES26-44DB-EBD8",
+    "name": "Diya Nair",
+    "email": "diya.nair@example.test",
+    "year": "1",
+    "branch": "ECE",
+    "event": "TES Winter Tech Bootcamp 2026"
+  },
+  "TES26-95E8-0CAC": {
+    "ticket_id": "TES26-95E8-0CAC",
+    "name": "Rohan Verma",
+    "email": "rohan.verma@example.test",
+    "year": "2",
+    "branch": "CSE",
+    "event": "TES Winter Tech Bootcamp 2026"
+  },
+  "TES26-9CC9-FFF4": {
+    "ticket_id": "TES26-9CC9-FFF4",
+    "name": "Alexandria Montgomery-Fitzpatrick III",
+    "email": "alexandria.mf@example.test",
+    "year": "1",
+    "branch": "AI&DS",
+    "event": "TES Winter Tech Bootcamp 2026"
+  },
+  "TES26-4979-7DA2": {
+    "ticket_id": "TES26-4979-7DA2",
+    "name": "Ananya Deshmukh",
+    "email": "ananya.deshmukh@example.test",
+    "year": "1",
+    "branch": "IT",
+    "event": "TES Winter Tech Bootcamp 2026"
+  },
+  "TES26-9575-6741": {
+    "ticket_id": "TES26-9575-6741",
+    "name": "Kabir Malhotra",
+    "email": "kabir.malhotra@example.test",
+    "year": "2",
+    "branch": "ME",
+    "event": "TES Winter Tech Bootcamp 2026"
+  },
+  "TES26-1E83-4464": {
+    "ticket_id": "TES26-1E83-4464",
+    "name": "Thirumalai Venkata Subramanian",
+    "email": "thirumalai.vs@example.test",
+    "year": "1",
+    "branch": "ECE",
+    "event": "TES Winter Tech Bootcamp 2026"
+  },
+  "TES26-5DD7-AAD7": {
+    "ticket_id": "TES26-5DD7-AAD7",
+    "name": "Sneha Kulkarni",
+    "email": "sneha.kulkarni@example.test",
+    "year": "3",
+    "branch": "CSE",
+    "event": "TES Winter Tech Bootcamp 2026"
+  },
+  "TES26-ABA5-E739": {
+    "ticket_id": "TES26-ABA5-E739",
+    "name": "Vikramaditya Rajagopalan",
+    "email": "vikram.r@example.test",
+    "year": "2",
+    "branch": "EE",
+    "event": "TES Winter Tech Bootcamp 2026"
+  },
+  "TES26-F62D-E191": {
+    "ticket_id": "TES26-F62D-E191",
+    "name": "Ishaan Joshi",
+    "email": "ishaan.joshi@example.test",
+    "year": "1",
+    "branch": "CSE",
+    "event": "TES Winter Tech Bootcamp 2026"
+  },
+  "TES26-B93C-D21D": {
+    "ticket_id": "TES26-B93C-D21D",
+    "name": "Meera Krishnan",
+    "email": "meera.krishnan@example.test",
+    "year": "2",
+    "branch": "AI&DS",
+    "event": "TES Winter Tech Bootcamp 2026"
+  },
+  "TES26-6DA9-4373": {
+    "ticket_id": "TES26-6DA9-4373",
+    "name": "Arjun Chatterjee",
+    "email": "arjun.chatterjee@example.test",
+    "year": "1",
+    "branch": "IT",
+    "event": "TES Winter Tech Bootcamp 2026"
+  },
+  "TES26-4393-535E": {
+    "ticket_id": "TES26-4393-535E",
+    "name": "Priyadarshini Balasubramanian Iyer",
+    "email": "priyadarshini.bi@example.test",
+    "year": "1",
+    "branch": "CSE",
+    "event": "TES Winter Tech Bootcamp 2026"
+  },
+  "TES26-CD87-792E": {
+    "ticket_id": "TES26-CD87-792E",
+    "name": "Devansh Agarwal",
+    "email": "devansh.agarwal@example.test",
+    "year": "3",
+    "branch": "ECE",
+    "event": "TES Winter Tech Bootcamp 2026"
+  },
+  "TES26-A829-DBC9": {
+    "ticket_id": "TES26-A829-DBC9",
+    "name": "Niharika Sengupta",
+    "email": "niharika.s@example.test",
+    "year": "2",
+    "branch": "CSE",
+    "event": "TES Winter Tech Bootcamp 2026"
+  },
+  "TES26-6F6C-0ACC": {
+    "ticket_id": "TES26-6F6C-0ACC",
+    "name": "Siddharth Bansal",
+    "email": "siddharth.bansal@example.test",
+    "year": "1",
+    "branch": "ME",
+    "event": "TES Winter Tech Bootcamp 2026"
+  },
+  "TES26-9F82-A604": {
+    "ticket_id": "TES26-9F82-A604",
+    "name": "Tanvi Gokhale",
+    "email": "tanvi.gokhale@example.test",
+    "year": "4",
+    "branch": "CSE",
+    "event": "TES Winter Tech Bootcamp 2026"
+  },
+  "TES26-45A6-E05A": {
+    "ticket_id": "TES26-45A6-E05A",
+    "name": "Yashwant Narasimhan",
+    "email": "yashwant.n@example.test",
+    "year": "2",
+    "branch": "ECE",
+    "event": "TES Winter Tech Bootcamp 2026"
+  },
+  "TES26-7D28-2509": {
+    "ticket_id": "TES26-7D28-2509",
+    "name": "Kavyanjali Venkateshwaran",
+    "email": "kavyanjali.v@example.test",
+    "year": "1",
+    "branch": "AI&DS",
+    "event": "TES Winter Tech Bootcamp 2026"
+  },
+  "TES26-BCF7-19BD": {
+    "ticket_id": "TES26-BCF7-19BD",
+    "name": "Pranav Kulkarni",
+    "email": "pranav.k@example.test",
+    "year": "1",
+    "branch": "EE",
+    "event": "TES Winter Tech Bootcamp 2026"
+  },
+  "TES26-BA1A-967D": {
+    "ticket_id": "TES26-BA1A-967D",
+    "name": "Riya Saxena",
+    "email": "riya.saxena@example.test",
+    "year": "2",
+    "branch": "IT",
+    "event": "TES Winter Tech Bootcamp 2026"
+  },
+  "TES26-5BAF-B75A": {
+    "ticket_id": "TES26-5BAF-B75A",
+    "name": "Aditya Menon",
+    "email": "aditya.menon@example.test",
+    "year": "1",
+    "branch": "CSE",
+    "event": "TES Winter Tech Bootcamp 2026"
+  },
+  "TES26-04AD-1241": {
+    "ticket_id": "TES26-04AD-1241",
+    "name": "Sample One",
+    "email": "one@example.test",
+    "year": "1",
+    "branch": "CSE",
+    "event": "TES Winter Tech Bootcamp 2026"
+  },
+  "TES26-9A8D-02E7": {
+    "ticket_id": "TES26-9A8D-02E7",
+    "name": "Sample Two",
+    "email": "two@example.test",
+    "year": "2",
+    "branch": "ECE",
+    "event": "TES Winter Tech Bootcamp 2026"
+  },
+  "TES26-2DAC-306D": {
+    "ticket_id": "TES26-2DAC-306D",
+    "name": "Zoya Siddiqui",
+    "email": "zoya.siddiqui@example.test",
+    "year": "1",
+    "branch": "CSE",
+    "event": "TES Winter Tech Bootcamp 2026"
+  }
+}
